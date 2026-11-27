@@ -29,7 +29,7 @@
 
 ```bash
 git clone https://github.com/nastylex/aerion-sentinel.git
-cd open-networks
+cd aerion-sentinel
 python3 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
