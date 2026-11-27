@@ -28,19 +28,17 @@
 ### Kali Linux / Linux
 
 ```bash
-git clone https://github.com/nastylex/open-networks.git
+git clone https://github.com/nastylex/aerion-sentinel.git
 cd open-networks
 python3 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
 ```
 
-If you are working from the Sentinel project files/branch rather than the original repository checkout, use the same steps in the Sentinel folder.
-
 ### Windows PowerShell
 
 ```powershell
-git clone https://github.com/nastylex/open-networks.git
+git clone https://github.com/nastylex/aerion-sentinel.git
 cd open-networks
 py -m venv .venv
 .\.venv\Scripts\Activate.ps1
